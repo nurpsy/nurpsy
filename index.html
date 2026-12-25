@@ -1,167 +1,169 @@
-@font-face{font-family:"Cormorant Garamond";src:url(../fonts/CormorantGaramond-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant Garamond";src:url(../fonts/CormorantGaramond-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant Garamond";src:url(../fonts/CormorantGaramond-MediumItalic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(../fonts/DMSans-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(../fonts/DMSans-Medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(../fonts/DMSans-Bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-:root{--night:#1e4d3b;--night-2:#2b6a4f;--light:#f28b3c;--glow:#ffc48f;--paper:#fbfaf7;--ink:#1f2433;--muted:#5d6475;--line:#e4e2dc;--r:16px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:17px}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-a{color:inherit}
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nurpsy | Psykisk helse, atferd, relasjoner og endring</title>
+<meta name="description" content="Samtaler, workshops og foredrag om psykisk helse på norsk, dari, farsi og usbekisk. Najmuddin Uzbek, master i psykologi.">
+<link rel="canonical" href="https://nurpsy.no/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nurpsy – Én tanke - ny innsikt - nye endringer.">
+<meta property="og:description" content="Samtaler, workshops og foredrag om psykisk helse på norsk, dari, farsi og usbekisk.">
+<meta property="og:url" content="https://nurpsy.no/">
+<meta property="og:image" content="https://nurpsy.no/assets/img/og-image.png">
+<meta property="og:locale" content="nb_NO">
+<meta name="theme-color" content="#1e4d3b">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
 
-header{position:absolute;top:0;left:0;right:0;z-index:5}
-.nav{display:flex;justify-content:space-between;align-items:center;height:84px;color:#fff}
-.brand{text-decoration:none;display:flex;align-items:center;gap:12px;line-height:1}
-.brand .mark{width:46px;height:38px;color:#fff}
-.brand b span{color:var(--light)}
-.brand .bt{display:flex;flex-direction:column;gap:3px}
-.brand small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
-.nur{background:#fff;border-bottom:1px solid var(--line)}
-.nur-grid{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
-.nur-word{font-family:"Cormorant Garamond",serif;font-size:clamp(4rem,9vw,7rem);line-height:1;color:var(--night)}
-.nur-word span{display:block;font-size:.32em;color:#d2621a;margin-top:10px;letter-spacing:.06em}
-.nur h2{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:14px}
-.nur p{color:#3a4050;margin-bottom:12px;max-width:640px}
-@media(max-width:700px){.nur-grid{grid-template-columns:1fr;gap:20px}}
-.brand b{font-family:"Cormorant Garamond",serif;font-size:1.9rem;letter-spacing:.04em}
-.brand small{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
-.menu{display:flex;gap:30px;list-style:none}
-.menu a{text-decoration:none;font-size:.95rem;opacity:.9}
-.menu a:hover{color:var(--light)}
-.btn{display:inline-block;background:var(--light);color:var(--night);font-weight:700;text-decoration:none;padding:14px 28px;border-radius:999px;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .15s,background .2s}
-.btn:hover{background:var(--glow);transform:translateY(-1px)}
-.btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
-.btn.line:hover{border-color:var(--light);color:var(--light)}
-.toggle{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+<header>
+  <div class="wrap nav">
+    <a href="./" class="brand" aria-label="Nurpsy"><img src="assets/img/logo-hvit.svg" alt="Nurpsy" class="brand-logo"></a>
+    <button class="toggle" aria-label="Meny">☰</button>
+    <ul class="menu">
+      <li><a href="#tilbud">Tilbud</a></li>
+      <li><a href="#om">Om meg</a></li>
+      <li><a href="#samarbeid">For organisasjoner</a></li>
+      <li><a href="#faq">Spørsmål</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a href="#kontakt" class="btn">Ta kontakt</a>
+  </div>
+</header>
 
-.hero{background:linear-gradient(180deg,var(--night),var(--night-2));color:#fff;padding:170px 0 120px;position:relative;overflow:hidden}
-.hero .wrap{position:relative;z-index:1}
-.kicker{color:var(--light);letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;font-weight:700;margin-bottom:18px}
-.hero h1{font-size:clamp(2.6rem,5.4vw,4.4rem);max-width:760px;margin-bottom:24px}
-.hero h1 i{color:var(--light)}
-.hero p{max-width:580px;font-size:1.15rem;opacity:.85;margin-bottom:36px}
-.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
-.meaning{margin-top:56px;display:inline-flex;gap:14px;align-items:center;font-size:.92rem;opacity:.8;border-top:1px solid rgba(255,255,255,.2);padding-top:18px}
-.meaning b{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--light)}
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Psykisk helse · Atferd · Relasjoner · Endring</div>
+    <h1>Én tanke – nye endringer</h1>
+    <p>Samtaler, workshops og foredrag på norsk, dari, farsi og usbekisk.</p>
+    <div class="langs"><span>Norsk</span><span>Dari</span><span>Farsi</span><span>Usbekisk</span></div>
+    <p class="intro">Å skape et liv i et nytt land krever styrke. Språk, arbeid, familie og følelsen av å stå mellom ulike kulturer kan påvirke hvordan man har det. Likevel er det mange som ikke snakker om det.</p>
+    <div class="actions" style="margin-top:30px">
+      <a href="#kontakt" class="btn">Ta kontakt</a>
+      <a href="#tilbud" class="btn line">Dette tilbyr jeg</a>
+    </div>
+  </div>
+</section>
 
-section{padding:96px 0}
-.head{max-width:660px;margin-bottom:52px}
-.head h2{font-size:clamp(2rem,3.4vw,2.8rem);margin-bottom:12px}
-.head p{color:var(--muted);font-size:1.07rem}
+<section class="nur" id="nur">
+  <div class="wrap nur-grid">
+    <div class="nur-word" lang="fa">نور<span lang="nb">nūr · lys</span></div>
+    <div>
+      <div class="kicker" style="color:#d2621a">Navnet</div>
+      <h2>Hva betyr Nur?</h2>
+      <p><em>Nur</em> betyr «lys» på blant annet dari, farsi, usbekisk og arabisk. Lys gjør det mulig å se det som var skjult, og å finne veien videre.</p>
+      <p>Det er det samtalene handler om: å skape forståelse for det du bærer på, gi retning og vekke håp. <em>Psy</em> står for psyke og psykologi. Sammen blir det Nurpsy: lys på psykisk helse.</p>
+    </div>
+  </div>
+</section>
 
-/* Founder */
-.founder{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
-.portrait{position:relative;aspect-ratio:4/5;border-radius:var(--r);background:linear-gradient(160deg,#eef5ef,#fdeee2);display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:24px;border:2px dashed #9cbfa9}
-.portrait .badge{position:absolute;bottom:-22px;left:24px;right:24px;background:var(--night);color:#fff;border-radius:12px;padding:16px 20px;font-size:.92rem;text-align:left}
-.portrait .badge b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--light)}
-.founder h2{font-size:clamp(2rem,3.4vw,2.7rem);margin-bottom:18px}
-.founder p{margin-bottom:16px;color:#3a4050}
-.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;color:var(--night);margin-top:10px}
+<section id="tilbud">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker" style="color:#d2621a">Dette tilbyr jeg</div>
+      <p>Et menneskesentrert perspektiv på psykisk helse, atferd, relasjoner og endring.</p>
+      <p>Jeg tilbyr kultursensitive tjenester for ungdom og voksne, særlig personer med innvandrerbakgrunn, med fokus på psykisk helse, identitet, tilhørighet og mestring. Tilbudene gis på norsk, dari, farsi og usbekisk og er relevante for enkeltpersoner, foreninger, skoler, kommuner og arbeidsplasser.</p>
+    </div>
+    <div class="boxes">
+      <details class="box" name="tilbud">
+        <summary><small>For enkeltpersoner</small><h3>Samtale</h3></summary>
+        <p>Et trygt rom der unge og voksne kan snakke om det de bærer på, og finne ut hva som er viktig videre. Man kan velge det språket som er lettest.</p>
+        <a href="#kontakt" class="btn" data-topic="Samtale">Ta kontakt</a>
+      </details>
+      <details class="box" name="tilbud">
+        <summary><small>For samarbeidspartnere</small><h3>Workshops</h3></summary>
+        <p>For personer med innvandrerbakgrunn som møter barrierer i samfunnet og arbeidslivet – basert på navn og/eller opprinnelse. Et opplegg med fokus på unge, men tilbudet er åpent for alle.</p>
+        <a href="#kontakt" class="btn" data-topic="Workshop">Ta kontakt</a>
+      </details>
+      <details class="box" name="tilbud">
+        <summary><small>For ungdom</small><h3>Aktiviteter for ungdom</h3></summary>
+        <p>Aktiviteter for ungdom med fokus på identitet, tilhørighet og mestring.</p>
+        <a href="#kontakt" class="btn" data-topic="Aktivitet for ungdom">Ta kontakt</a>
+      </details>
+      <details class="box" name="tilbud">
+        <summary><small>For grupper</small><h3>Foredrag</h3></summary>
+        <p>Foredrag om psykisk helse, atferd, relasjoner og endring, for foreninger, skoler, kommuner og arbeidsplasser.</p>
+        <a href="#kontakt" class="btn" data-topic="Foredrag">Ta kontakt</a>
+      </details>
+    </div>
+  </div>
+</section>
 
-/* Model */
-.model{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.wheel{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.wheel div{padding:34px 26px;border-right:1px solid var(--line)}
-.wheel div:last-child{border-right:0}
-.wheel span{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--light);line-height:1}
-.wheel h3{font-size:1.45rem;margin:8px 0}
-.wheel p{color:var(--muted);font-size:.95rem}
+<section id="om" class="model">
+  <div class="wrap">
+    <div class="founder">
+      <div class="portrait"><img src="assets/img/om-meg.svg" alt="Najmuddin Uzbek" class="portrait-img">
+        <div class="badge"><b>Najmuddin Uzbek</b> Psykologi, broderi og arbeidsmarkedstiltak </div>
+      </div>
+      <div>
+        <div class="kicker" style="color:#d2621a">Om meg</div>
+        <p>Jeg har en mastergrad i psykologi fra NTNU og over ti års erfaring med veiledning, menneskelig atferd, relasjoner og endringsprosesser. Gjennom arbeid i både offentlig og privat sektor har jeg opparbeidet meg bred erfaring med mennesker i ulike aldre og livssituasjoner, med forskjellige behov, erfaringer og kulturelle bakgrunner.</p>
+        <p>Jeg er opptatt av hvordan tanker, følelser, atferd og omgivelser påvirker vår psykiske helse, relasjoner og mulighetene vi har for personlig utvikling.</p>
+        <p>Gjennom Nurpsy ønsker jeg å gjøre psykologisk kunnskap relevant og tilgjengelig i hverdagen. Målet mitt er å bidra til økt selvinnsikt, mestring og positiv endring, gjennom meningsfull veiledning som hjelper enkeltpersoner og samarbeidspartnere med å identifisere egne ressurser, håndtere utfordringer og arbeide målrettet mot sine mål.</p>
+        <div class="sign">– Najmuddin Uzbek</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-/* Offer */
-.offer{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.card{border:1px solid var(--line);border-radius:var(--r);padding:34px;background:#fff;transition:box-shadow .2s}
-.card:hover{box-shadow:0 14px 40px rgba(30,77,59,.10)}
-.card small{color:#d2621a;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.75rem}
-.card h3{font-size:1.6rem;margin:6px 0 10px}
-.card p{color:var(--muted)}
-.card .meta{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink)}
+<section id="samarbeid">
+  <div class="wrap">
+    <div class="partner">
+      <div>
+        <h2>For enkeltpersoner, arbeidsgivere og organisasjoner</h2>
+        <p>Har du innvandrerbakgrunn eller jobber med mennesker med annen bakgrunn? Fortell meg hva du/dere ønsker å nå, så finner vi en form som passer.</p>
+      </div>
+      <a href="#kontakt" class="btn" data-topic="Samarbeid">Bli samarbeidspartner</a>
+    </div>
+  </div>
+</section>
 
-/* Values */
-.values{background:var(--night);color:#fff}
-.values .head p{color:rgba(255,255,255,.75)}
-.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.vgrid h3{font-size:1.4rem;color:var(--light);margin-bottom:6px}
-.vgrid p{opacity:.8;font-size:.97rem}
+<section id="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:820px">
+    <div class="head"><h2>Spørsmål og svar</h2></div>
+    <details><summary>Hvilke språk kan vi snakke på?</summary><p>Norsk, dari, farsi og usbekisk. Du velger det språket som er lettest for deg.</p></details>
+    <details><summary>Trenger jeg henvisning?</summary><p>Nei. Du kan ta kontakt direkte.</p></details>
+    <details><summary>Er samtalene behandling?</summary><p>Nei. Samtalene er støttende og erstatter ikke behandling hos lege eller psykolog.</p></details>
+    <details><summary>Er det taushetsplikt?</summary><p>Det du forteller blir mellom oss, og opplysninger behandles i tråd med personvernregelverket.</p></details>
+    <details><summary>Hva koster det?</summary><p>Prisene er individuelle og avtales ut fra behov og omfang. Ta kontakt, så finner vi en løsning som passer.</p></details>
+  </div>
+</section>
 
-/* FAQ */
-details{border-bottom:1px solid var(--line);padding:20px 0}
-summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+";color:#d2621a;font-size:1.4rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin-top:10px}
+<section id="kontakt" class="contact">
+  <div class="wrap cgrid">
+    <div class="clist">
+      <div class="kicker" style="color:#d2621a">Kontakt</div>
+      <h2 style="font-size:2.6rem;margin-bottom:16px">Ta kontakt</h2>
+      <p>Skriv eller ring, på det språket som er lettest for deg.</p>
+      <p>✉️ <a href="mailto:uzbek.najmuddin@gmail.com">uzbek.najmuddin@gmail.com</a></p>
+      <p>📞 <a href="tel:+4746383849">+47 463 83 849</a></p>
+      <p>🌐 <a href="https://nurpsy.no" target="_blank" rel="noopener">nurpsy.no</a></p>
+      <div class="disclaimer">Samtalene er støttende og erstatter ikke behandling hos lege eller psykolog. Ved akutt fare for liv og helse: ring <strong>113</strong>. Trenger du noen å snakke med, kan du ringe Mental Helses hjelpetelefon på <strong>116 123</strong>.</div>
+    </div>
+    <form id="kform" action="mailto:uzbek.najmuddin@gmail.com" method="post" enctype="text/plain">
+      <div><label for="n">Navn</label><input id="n" required></div>
+      <div><label for="k">E-post eller telefon</label><input id="k" required></div>
+      <div><label for="t">Hva gjelder det?</label><select id="t"><option>Samtale</option><option>Workshop</option><option>Aktivitet for ungdom</option><option>Foredrag</option><option>Samarbeid</option><option>Annet</option></select></div>
+      <div><label for="l">Foretrukket språk</label><select id="l"><option>Norsk</option><option>Dari</option><option>Farsi</option><option>Usbekisk</option></select></div>
+      <div><label for="m">Melding (valgfritt)</label><textarea id="m" placeholder="Skriv kort. Du trenger ikke dele sensitive detaljer her."></textarea></div>
+      <button class="btn" type="submit">Send melding</button>
+            <p class="small">Ikke del helseopplysninger i skjemaet. Det tar vi i samtalen.</p>
+    </form>
+  </div>
+</section>
 
-/* Contact */
-.contact{background:linear-gradient(180deg,var(--paper),#f2efe7)}
-.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.clist p{margin-bottom:12px}
-.clist a{color:var(--night);font-weight:700}
-form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;gap:14px}
-label{font-size:.88rem;font-weight:500}
-input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--paper)}
-textarea{min-height:120px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--light);border-color:transparent}
-.small{font-size:.84rem;color:var(--muted)}
-.sent{display:none;background:#e9f5ee;color:#1f5b39;border-radius:10px;padding:12px 14px;font-size:.92rem}
-.urgent{margin-top:22px;background:#fff;border-left:4px solid #c0392b;border-radius:8px;padding:14px 18px;font-size:.92rem}
+<footer>
+  <div class="wrap">
+    <div>© 2026 Nurpsy · NUR UZBEK · Org.nr. 938 959 811 · <a href="mailto:uzbek.najmuddin@gmail.com">uzbek.najmuddin@gmail.com</a></div>
+    <div><a href="personvern.html">Personvernerklæring</a></div>
+  </div>
+</footer>
 
-footer{background:var(--night);color:rgba(255,255,255,.7);padding:36px 0;font-size:.88rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
-@media(max-width:900px){
-  .founder,.cgrid{grid-template-columns:1fr}
-  .wheel{grid-template-columns:1fr 1fr}.wheel div:nth-child(2){border-right:0}.wheel div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .offer,.vgrid{grid-template-columns:1fr}
-  .menu{display:none;position:absolute;top:84px;left:0;right:0;background:var(--night);flex-direction:column;padding:20px 24px}
-  .menu.open{display:flex}.toggle{display:block}.nav>.btn{display:none}
-  .portrait{max-width:420px}
-}
-@media(max-width:520px){.wheel{grid-template-columns:1fr}.wheel div{border-right:0;border-bottom:1px solid var(--line)}section{padding:68px 0}.hero{padding:140px 0 90px}}
-
-.langs{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 30px}
-.langs span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:.88rem}
-.intro{font-size:1.15rem;max-width:640px;opacity:.9;margin-bottom:14px}
-.offer3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.cv{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:56px}
-.cv h3{font-size:1.45rem;margin-bottom:12px;color:var(--night)}
-.cv ul{list-style:none}
-.cv li{padding:10px 0;border-top:1px solid var(--line);font-size:.94rem}
-.cv li b{display:block;font-weight:700}
-.cv li span{color:var(--muted);font-size:.88rem}
-.partner{background:var(--night);color:#fff;border-radius:var(--r);padding:48px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-.partner h2{font-size:2.3rem;margin-bottom:8px;color:var(--light)}
-.partner p{opacity:.85;max-width:560px}
-.disclaimer{background:#fff;border-left:4px solid #c0392b;border-radius:8px;padding:16px 20px;font-size:.94rem;margin-top:24px}
-@media(max-width:900px){.offer3,.cv{grid-template-columns:1fr}.partner{padding:32px}}
-
-/* Personvern */
-.legal{padding:150px 0 80px}
-.legal h1{font-size:clamp(2.2rem,4vw,3rem);color:var(--night);margin-bottom:10px}
-.legal h2{font-size:1.6rem;color:var(--night);margin:34px 0 8px}
-.legal p,.legal li{color:#3a4050;margin-bottom:10px}
-.legal ul{padding-left:22px}
-.legal a{color:#d2621a}
-.subhead{background:var(--night)}
-.subhead header{position:static}
-a:focus-visible,button:focus-visible{outline:3px solid var(--light);outline-offset:3px}
-.brand-logo{height:58px;width:auto;display:block;margin-left:-14px}
-.portrait{padding:0!important;border:0!important;background:var(--night)!important}
-.portrait-img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);display:block}
-@media(max-width:520px){.brand-logo{height:48px}}
-
-/* Tilbud: klikkbare bokser */
-.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
-.box{border:1px solid var(--line);border-radius:var(--r);background:#fff;padding:0;transition:box-shadow .2s}
-.box:hover,.box[open]{box-shadow:0 14px 40px rgba(30,77,59,.10)}
-.box summary{display:block;position:relative;padding:22px 22px 48px;min-height:150px}
-.box summary::-webkit-details-marker{display:none}
-.box summary::after{content:"Les mer +";position:absolute;left:22px;bottom:16px;font-size:.9rem}
-.box[open] summary::after{content:"Lukk –"}
-.box small{display:block;color:#d2621a;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem}
-.box h3{font-size:1.45rem;margin-top:6px}
-.box p{padding:0 22px;margin:0 0 16px;font-size:.94rem}
-.box .btn{margin:0 22px 22px;padding:9px 20px;font-size:.9rem}
-@media(max-width:900px){.boxes{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.boxes{grid-template-columns:1fr}.box summary{min-height:0}}
+<script src="assets/js/main.js"></script>
+</body>
+</html>
